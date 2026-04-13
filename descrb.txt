@@ -1,0 +1,1 @@
+基于微信小程序的校园兼职系统+node 基于微信小程序的书籍销售系统+node 党建工作小秘书+ssm 党员之家服务系统小程序+springboot 个人健康信息管理小程序+springboot “最多跑一次”微信小程序+ssm “健康早知道”微信小程序+ssm 基于微信小程序的学生宿舍管理系统+node 语言课学习系统的设计与实现+springboot 超市售货管理平台小程序+springboot 大学生党务学习平台小程序+springboot 大学生校园兼职微信小程序+springboot 大学生心理健康测评管理系统小程序+springboot 电器维修系统小程序+springboot 电影交流平台小程序+springboot 高校宿舍信息管理系统小程序+springboot
